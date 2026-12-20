@@ -18,6 +18,7 @@ const targets = [
   ".service-category > h3",
   ".service-card",
   ".cta-band",
+  ".review-card",
   ".help-grid article",
   ".company-grid article",
   ".faq-layout > *",
