@@ -1,6 +1,6 @@
-import Page from "../_components/About"
 import { getLocale } from "../_lib/locale"
+import { AboutPage } from "../_components/SitePages"
 
 export default async function Route() {
-  return <Page locale={await getLocale()} />
+  return <AboutPage locale={await getLocale()} />
 }

@@ -1,0 +1,679 @@
+{
+  "locale": "en",
+  "dir": "ltr",
+  "ui": {
+    "top_l": "<b style=\"color:#EB8832\">UAE 55</b> · 55 Years of Unity. Generations of Ambition. ›",
+    "call": "Call / WhatsApp",
+    "home": "Home",
+    "about": "About",
+    "process": "Our Process",
+    "services": "Services",
+    "contact": "Contact Us",
+    "book": "Book a Free Consultation",
+    "arrow": "→",
+    "chev": "›",
+    "fin": "Banking & Financial Solutions",
+    "biz": "Business & Digital Solutions",
+    "badge": "TRUSTED",
+    "tag": "Supporting Individuals & Businesses Across the UAE",
+    "h1": "One Partner for Business, Banking, Finance <em>& Property.</em>",
+    "hp": "From banking and finance to digital solutions and business systems — one team guiding you across 18+ UAE banks.",
+    "explore": "Explore Our Services",
+    "s1": "Years of combined banking experience",
+    "s2": "UAE banks in our network",
+    "s3": "Trusted partners",
+    "camp": "Explore the UAE 55 Campaign",
+    "ab_e": "About Al Aidy Group",
+    "ab_h": "A trusted partner for every financial step.",
+    "ab_p": "Al Aidy Group is a Dubai-based group operating since 2021, expanding in 2025 with Al Aidy Solutions & Services. Our team brings 16+ years of combined banking experience and access to 18+ banks across the UAE.",
+    "since": "<b>Since 2021</b>Dubai-based group",
+    "ib_e": "Islamic Banking",
+    "ib_h": "Access to Financial Solutions Across Leading UAE Islamic Banks",
+    "ib_p": "Bank names and logos are shown for reference only. Al Aidy Group is an independent financing broker and is not an official agent or representative of any bank. All products are subject to each bank's criteria and final approval.",
+    "pending": "LOGO PENDING VERIFICATION",
+    "jr_e": "Your Journey",
+    "jr_h": "Support at Every Stage of Your Journey",
+    "jr_p": "Banking, finance, digital growth and business systems — guided by one team.",
+    "start": "Start Your Journey",
+    "pr_e": "How It Works",
+    "pr_h": "Our Process, Made Simple",
+    "pr_p": "Three clear steps from your first conversation to your bank's final decision.",
+    "step": "STEP",
+    "sv_e": "Our Services",
+    "sv_h": "Business & Financial Solutions, Built Around You",
+    "sv_p": "Nine services in two areas — one team to guide you.",
+    "more": "Learn more",
+    "nsure_h": "Not sure where to start? Talk to our team first.",
+    "nsure_p": "Your first consultation is free.",
+    "rv_e": "Google Reviews",
+    "rv_h": "What Our Clients Say",
+    "rv_rating": "Google rating",
+    "rv_count": "Rating & review count load live from our Google Business Profile",
+    "rv_all": "View All Reviews on Google",
+    "rv_leave": "Leave Us a Review",
+    "live": "Live from Google",
+    "fq_e": "FAQ",
+    "fq_h": "Frequently Asked Questions",
+    "fq_p": "Can't find your answer? Our team is happy to help.",
+    "fn_e": "Next Step",
+    "fn_h": "Ready to Take the Next Step?",
+    "fn_p": "Speak with our team and find the right path for you or your business.",
+    "wa": "WhatsApp Us",
+    "ct_e": "Contact Us",
+    "ct_h": "We're here to help.",
+    "ct_p": "Visit our office in Dubai, call us, or send us a message on WhatsApp.",
+    "office": "Office",
+    "addr": "Office 303-275, Westburry Tower-1, Dubai, UAE",
+    "phone": "Phone & WhatsApp",
+    "email": "Email",
+    "ft_d": "One partner for business, banking, finance & property across the UAE.",
+    "slogan": "Al Aidy… A Hand That Builds Trust",
+    "company": "Company",
+    "free": "Free Consultation",
+    "camp_l": "UAE 55 Campaign",
+    "lic": "Services are provided by Al Aidy Group companies under their respective licences: Al Aidy Solution and Services FZCO (IFZA, Licence 69321) · Al Aidy Development FZE (Ajman Free Zone, Licence 59208) · Al Aidy Marketing Management (Dubai DET, Licence 988717). Advertiser Permit No. 4974958.",
+    "disc": "Banking and financial products are subject to each bank's eligibility criteria, terms and final approval. Al Aidy Group does not guarantee approval.",
+    "copy": "© 2026 Al Aidy Group · Privacy Policy · Terms of Use",
+    "pv": "DESIGN PREVIEW · not the live website",
+    "overview": "Overview",
+    "help": "What We Help With",
+    "talk": "Talk to Our Team",
+    "band_h": "Ready to take the next step?",
+    "band_p": "Your first consultation is free. Speak with our team today.",
+    "crumb_s": "Services",
+    "features": [
+      {
+        "title": "Competitive Options",
+        "text": "We compare banking options against your profile."
+      },
+      {
+        "title": "Access Across 18+ Banks",
+        "text": "One conversation, many leading UAE banks."
+      },
+      {
+        "title": "End-to-End Guidance",
+        "text": "From profile review through to application follow-up."
+      }
+    ],
+    "heroSlides": [
+      "Business & Dubai",
+      "Banking Support",
+      "Property & Mortgage",
+      "Your New Home"
+    ]
+  },
+  "services": [
+    {
+      "slug": "business-banking-support",
+      "category": "banking-financial",
+      "name": "Business Banking Support",
+      "cardText": "Guidance on opening business accounts with suitable banks.",
+      "heroTitle": "Business banking, <em>made simpler.</em>",
+      "heroSubtitle": "Support with opening and managing business accounts with suitable UAE banks.",
+      "overview": "Opening a business account can take time, and requirements differ from bank to bank. We help you prepare the right documents and approach banks that suit your business profile.",
+      "items": [
+        {
+          "title": "Account Opening Support",
+          "text": "Guidance through the business account opening journey."
+        },
+        {
+          "title": "Document Preparation",
+          "text": "Help organising the documents banks usually request."
+        },
+        {
+          "title": "Bank Matching",
+          "text": "Approaching banks that suit your activity and profile."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Profile Review",
+          "text": "We understand your needs, documents and eligibility before anything is submitted."
+        },
+        {
+          "title": "Bank Matching",
+          "text": "We compare suitable options across our UAE bank network."
+        },
+        {
+          "title": "Application Follow-Up",
+          "text": "We follow up with the bank and keep you updated at every stage."
+        }
+      ],
+      "licenceNote": "Provided by Al Aidy Solution and Services FZCO — IFZA Licence No. 69321 (Financing Broker · Mortgage Consultant · Corporate Services Provider).",
+      "showFinanceDisclaimer": true,
+      "cardImage": "/images/services/svc-bizbanking.png",
+      "heroImage": "/images/services/svc-bizbanking.png",
+      "wideBanner": "/images/hero/hero-bank.png"
+    },
+    {
+      "slug": "business-finance",
+      "category": "banking-financial",
+      "name": "Business Finance",
+      "cardText": "Explore finance options to support your business growth.",
+      "heroTitle": "Finance options to help <em>your business grow.</em>",
+      "heroSubtitle": "Explore business finance options across our UAE bank network.",
+      "overview": "Every business has different finance needs depending on its stage, size and activity. We review your profile and help you explore suitable options across our bank network.",
+      "items": [
+        {
+          "title": "Needs Review",
+          "text": "Understanding what your business needs and why."
+        },
+        {
+          "title": "Option Comparison",
+          "text": "Comparing available options across suitable banks."
+        },
+        {
+          "title": "Application Support",
+          "text": "Preparing and following up on your application."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Profile Review",
+          "text": "We understand your needs, documents and eligibility before anything is submitted."
+        },
+        {
+          "title": "Bank Matching",
+          "text": "We compare suitable options across our UAE bank network."
+        },
+        {
+          "title": "Application Follow-Up",
+          "text": "We follow up with the bank and keep you updated at every stage."
+        }
+      ],
+      "licenceNote": "Provided by Al Aidy Solution and Services FZCO — IFZA Licence No. 69321 (Financing Broker · Mortgage Consultant · Corporate Services Provider).",
+      "showFinanceDisclaimer": true,
+      "cardImage": "/images/services/svc-bizfinance.png",
+      "heroImage": "/images/services/svc-bizfinance.png",
+      "wideBanner": null
+    },
+    {
+      "slug": "mortgage-solutions",
+      "category": "banking-financial",
+      "name": "Mortgage Solutions",
+      "cardText": "Compare home finance options before you decide.",
+      "heroTitle": "Before you choose your home, <em>choose your finance.</em>",
+      "heroSubtitle": "Compare home finance options across UAE banks before you decide.",
+      "overview": "Your home finance shapes your real budget and options. We help you understand your eligibility and compare mortgage options across our bank network — for a new purchase or a mortgage transfer.",
+      "items": [
+        {
+          "title": "Home Purchase Finance",
+          "text": "Exploring finance options for buying your home."
+        },
+        {
+          "title": "Mortgage Transfer",
+          "text": "Reviewing options to move your existing mortgage."
+        },
+        {
+          "title": "Eligibility Review",
+          "text": "Understanding where you stand before you apply."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Profile Review",
+          "text": "We understand your needs, documents and eligibility before anything is submitted."
+        },
+        {
+          "title": "Bank Matching",
+          "text": "We compare suitable options across our UAE bank network."
+        },
+        {
+          "title": "Application Follow-Up",
+          "text": "We follow up with the bank and keep you updated at every stage."
+        }
+      ],
+      "licenceNote": "Provided by Al Aidy Solution and Services FZCO — IFZA Licence No. 69321 (Financing Broker · Mortgage Consultant · Corporate Services Provider).",
+      "showFinanceDisclaimer": true,
+      "cardImage": "/images/services/svc-mortgage.png",
+      "heroImage": "/images/services/svc-mortgage.png",
+      "wideBanner": "/images/hero/hero-villa.png"
+    },
+    {
+      "slug": "personal-finance",
+      "category": "banking-financial",
+      "name": "Personal Finance",
+      "cardText": "Personal finance options matched to your profile.",
+      "heroTitle": "Personal finance, <em>matched to your profile.</em>",
+      "heroSubtitle": "Find personal finance options that suit your needs.",
+      "overview": "We look at your profile first, then help you compare personal finance options from suitable banks — with clear guidance on profit rates, fees and requirements before you decide.",
+      "items": [
+        {
+          "title": "Profile Assessment",
+          "text": "Understanding your income, commitments and eligibility."
+        },
+        {
+          "title": "Bank Comparison",
+          "text": "Comparing suitable options from our bank network."
+        },
+        {
+          "title": "Application Follow-Up",
+          "text": "Staying in touch with the bank until a final decision."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Profile Review",
+          "text": "We understand your needs, documents and eligibility before anything is submitted."
+        },
+        {
+          "title": "Bank Matching",
+          "text": "We compare suitable options across our UAE bank network."
+        },
+        {
+          "title": "Application Follow-Up",
+          "text": "We follow up with the bank and keep you updated at every stage."
+        }
+      ],
+      "licenceNote": "Provided by Al Aidy Solution and Services FZCO — IFZA Licence No. 69321 (Financing Broker · Mortgage Consultant · Corporate Services Provider).",
+      "showFinanceDisclaimer": true,
+      "cardImage": "/images/services/svc-personal.png",
+      "heroImage": "/images/services/svc-personal.png",
+      "wideBanner": null
+    },
+    {
+      "slug": "credit-cards",
+      "category": "banking-financial",
+      "name": "Credit Cards",
+      "cardText": "Find a card that suits your lifestyle and spending.",
+      "heroTitle": "The right card for <em>the way you spend.</em>",
+      "heroSubtitle": "Explore credit cards that suit your lifestyle and spending.",
+      "overview": "With many cards available in the UAE, choosing the right one can be confusing. We help you compare cards based on your profile and how you plan to use them.",
+      "items": [
+        {
+          "title": "Card Comparison",
+          "text": "Comparing cards based on your spending and lifestyle."
+        },
+        {
+          "title": "Eligibility Guidance",
+          "text": "Understanding requirements before you apply."
+        },
+        {
+          "title": "Application Support",
+          "text": "Guidance through the application process."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Profile Review",
+          "text": "We understand your needs, documents and eligibility before anything is submitted."
+        },
+        {
+          "title": "Bank Matching",
+          "text": "We compare suitable options across our UAE bank network."
+        },
+        {
+          "title": "Application Follow-Up",
+          "text": "We follow up with the bank and keep you updated at every stage."
+        }
+      ],
+      "licenceNote": "Provided by Al Aidy Solution and Services FZCO — IFZA Licence No. 69321 (Financing Broker · Mortgage Consultant · Corporate Services Provider).",
+      "showFinanceDisclaimer": true,
+      "cardImage": "/images/services/svc-cards.png",
+      "heroImage": "/images/services/svc-cards.png",
+      "wideBanner": null
+    },
+    {
+      "slug": "digital-marketing",
+      "category": "business-digital",
+      "name": "Digital Marketing",
+      "cardText": "Social media, content, ads and lead generation.",
+      "heroTitle": "Grow your brand <em>online.</em>",
+      "heroSubtitle": "Social media, content, paid advertising and lead generation — planned around your business.",
+      "overview": "A strong online presence helps customers find, trust and contact your business. Our marketing team plans and manages your content, social media and campaigns, and reports clearly on the results.",
+      "items": [
+        {
+          "title": "Social Media Management",
+          "text": "Monthly plans, consistent design and active community management."
+        },
+        {
+          "title": "Content & Video Production",
+          "text": "Reels, photography, motion graphics and copywriting."
+        },
+        {
+          "title": "Paid Advertising",
+          "text": "Campaigns on Meta, TikTok, Google, Snapchat and LinkedIn."
+        },
+        {
+          "title": "Lead Generation",
+          "text": "Campaigns and forms built to bring enquiries you can follow up."
+        },
+        {
+          "title": "SEO & Online Presence",
+          "text": "Search visibility, Google Business Profile and local presence."
+        },
+        {
+          "title": "Branding & Design",
+          "text": "Visual identity and templates that keep your brand consistent."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Discovery",
+          "text": "We understand your business, audience and goals."
+        },
+        {
+          "title": "Plan & Create",
+          "text": "We plan the content, campaigns and channels you need."
+        },
+        {
+          "title": "Launch & Report",
+          "text": "We launch, track the results and report back to you."
+        }
+      ],
+      "licenceNote": "Provided by Al Aidy Marketing Management — Dubai DET Licence No. 988717 (Marketing Management), and Al Aidy Development FZE — Licence No. 59208 (Advertising Services through Websites · Social Media Applications Development & Management).",
+      "showFinanceDisclaimer": false,
+      "cardImage": "/images/services/svc-digital.png",
+      "heroImage": "/images/services/svc-digital.png",
+      "wideBanner": null
+    },
+    {
+      "slug": "software-development",
+      "category": "business-digital",
+      "name": "Software Development",
+      "cardText": "Custom software, websites, dashboards and integrations.",
+      "heroTitle": "Software built around <em>how you work.</em>",
+      "heroSubtitle": "Custom software, websites, dashboards and system integration for growing businesses.",
+      "overview": "Off-the-shelf tools do not always fit the way a business really works. We design and build software, websites and dashboards that help your team work more efficiently and make better decisions.",
+      "items": [
+        {
+          "title": "Custom Software Development",
+          "text": "Applications designed around your processes and users."
+        },
+        {
+          "title": "Website Development",
+          "text": "Fast, mobile-friendly, bilingual business websites."
+        },
+        {
+          "title": "Business Dashboards & Reporting",
+          "text": "Live dashboards that bring your key numbers together."
+        },
+        {
+          "title": "System Integration",
+          "text": "Connecting your apps and systems so data flows once."
+        },
+        {
+          "title": "Business Process Automation",
+          "text": "Automating repetitive tasks, approvals and notifications."
+        },
+        {
+          "title": "Software Installation & Setup",
+          "text": "Installing, configuring and setting up business software."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Discovery",
+          "text": "We map your processes, users and goals before choosing any solution."
+        },
+        {
+          "title": "Plan & Build",
+          "text": "We design, configure and build the solution in clear, reviewed stages."
+        },
+        {
+          "title": "Launch & Support",
+          "text": "We train your team, go live and stay with you after launch."
+        }
+      ],
+      "licenceNote": "Provided by Al Aidy Development FZE — Ajman Free Zone Licence No. 59208 (Computer Systems & Software Designing · Software Installation · Network Websites Designing).",
+      "showFinanceDisclaimer": false,
+      "cardImage": "/images/services/svc-setup.png",
+      "heroImage": "/images/services/svc-setup.png",
+      "wideBanner": null
+    },
+    {
+      "slug": "erp-systems",
+      "category": "business-digital",
+      "name": "ERP Systems",
+      "cardText": "Sales, inventory, CRM and operations in one platform.",
+      "heroTitle": "One system to run <em>your whole business.</em>",
+      "heroSubtitle": "ERP implementation for sales, operations, inventory, CRM and reporting — in one unified platform.",
+      "overview": "When sales, accounts and stock live in separate files, numbers never match. An ERP system records each transaction once and shares it across the business — so everyone works from the same numbers.",
+      "items": [
+        {
+          "title": "ERP Implementation",
+          "text": "Planning, configuration and go-live of your ERP platform."
+        },
+        {
+          "title": "CRM Solutions",
+          "text": "Track leads, clients and follow-ups in one place."
+        },
+        {
+          "title": "Inventory Management",
+          "text": "Real-time stock levels, movements and valuation."
+        },
+        {
+          "title": "Sales & Operations Management",
+          "text": "Quotations, orders, invoices and operations workflows."
+        },
+        {
+          "title": "Business Process Automation",
+          "text": "Approvals, workflows and alerts that run automatically."
+        },
+        {
+          "title": "Dashboards & Reporting",
+          "text": "Clear reports and live dashboards for management."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Discovery",
+          "text": "We map your processes, users and goals before choosing any solution."
+        },
+        {
+          "title": "Plan & Build",
+          "text": "We design, configure and build the solution in clear, reviewed stages."
+        },
+        {
+          "title": "Launch & Support",
+          "text": "We train your team, go live and stay with you after launch."
+        }
+      ],
+      "licenceNote": "Provided by Al Aidy Development FZE — Ajman Free Zone Licence No. 59208 (Computer Systems & Software Designing · Software Installation · Network Websites Designing).",
+      "showFinanceDisclaimer": false,
+      "cardImage": "/images/services/svc-erp.png",
+      "heroImage": "/images/services/svc-erp.png",
+      "wideBanner": null
+    },
+    {
+      "slug": "accounting-services",
+      "category": "business-digital",
+      "name": "Accounting Services",
+      "cardText": "Bookkeeping, reporting and accounts management.",
+      "heroTitle": "Organised books. <em>Clear numbers.</em>",
+      "heroSubtitle": "Bookkeeping, financial reporting and accounts management for growing businesses.",
+      "overview": "Clear, up-to-date books help you understand your business and make confident decisions. Our accounting team keeps your records organised and delivers regular, easy-to-read reports.",
+      "items": [
+        {
+          "title": "Bookkeeping",
+          "text": "Accurate recording of your daily transactions."
+        },
+        {
+          "title": "Financial Reporting",
+          "text": "Regular profit & loss, cash flow and summary reports."
+        },
+        {
+          "title": "Accounts Management",
+          "text": "Managing receivables, payables and account balances."
+        },
+        {
+          "title": "Cash Flow Monitoring",
+          "text": "Keeping a clear view of money coming in and going out."
+        },
+        {
+          "title": "Accounting System Integration",
+          "text": "Connecting your accounting system with sales and operations."
+        },
+        {
+          "title": "Financial Record Organisation",
+          "text": "Organising and maintaining your accounting records and books."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Review",
+          "text": "We review your current records, systems and reporting needs."
+        },
+        {
+          "title": "Set Up & Organise",
+          "text": "We organise your books and set up a clear accounting structure."
+        },
+        {
+          "title": "Monthly Reporting",
+          "text": "You receive clear, regular reports on your financial position."
+        }
+      ],
+      "licenceNote": "Provided by Al Aidy Development FZE — Ajman Free Zone Licence No. 59208 (Accounting & Bookkeeping · Accounting Records and Books Keeping Organization).",
+      "showFinanceDisclaimer": false,
+      "cardImage": "/images/services/svc-accounting.png",
+      "heroImage": "/images/services/svc-accounting.png",
+      "wideBanner": null
+    }
+  ],
+  "about": {
+    "h1": "A trusted partner for every <em>financial step.</em>",
+    "p": "Al Aidy Group is a Dubai-based group supporting individuals and businesses across the UAE with banking, finance, property, digital and business solutions.",
+    "st_e": "Our Story",
+    "st_h": "From one service to one partner.",
+    "st_p1": "Al Aidy Group has been operating in Dubai since 2021. In 2025 the group expanded with Al Aidy Solutions & Services, and later with Al Aidy Development — bringing banking, finance, digital and business systems under one roof.",
+    "st_p2": "Our team brings 16+ years of combined banking experience and access to 18+ banks across the UAE — so our clients can compare options and move forward with confidence.",
+    "why_e": "Why Al Aidy",
+    "why_h": "What makes us different",
+    "gr_e": "Our Group",
+    "gr_h": "Our companies & licences"
+  },
+  "companies": [
+    {
+      "label": "DUBAI · LICENCE 988717",
+      "name": "Al Aidy Marketing Management",
+      "activities": [
+        "Marketing Management"
+      ]
+    },
+    {
+      "label": "IFZA · LICENCE 69321",
+      "name": "Al Aidy Solution and Services FZCO",
+      "activities": [
+        "Financing Broker",
+        "Mortgage Consultant",
+        "Corporate Services Provider",
+        "Social Media Applications Development & Management"
+      ]
+    },
+    {
+      "label": "AJMAN FREE ZONE · LICENCE 59208",
+      "name": "Al Aidy Development FZE",
+      "activities": [
+        "Computer Systems & Software Designing",
+        "Software Installation",
+        "Network Websites Designing",
+        "Accounting & Bookkeeping",
+        "Advertising Services through Websites"
+      ]
+    }
+  ],
+  "banks": [
+    {
+      "id": "dib",
+      "name": "Dubai Islamic Bank",
+      "logo": "/images/banks/bank-dib.png"
+    },
+    {
+      "id": "adib",
+      "name": "Abu Dhabi Islamic Bank",
+      "logo": "/images/banks/bank-adib.png"
+    },
+    {
+      "id": "ei",
+      "name": "Emirates Islamic",
+      "logo": "/images/banks/bank-ei.png"
+    },
+    {
+      "id": "sib",
+      "name": "Sharjah Islamic Bank",
+      "logo": "/images/banks/bank-sib.png"
+    },
+    {
+      "id": "ajman",
+      "name": "Ajman Bank",
+      "logo": "/images/banks/bank-ajman.png"
+    },
+    {
+      "id": "hilal",
+      "name": "Al Hilal Bank",
+      "logo": "/images/banks/bank-hilal.png"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the first consultation free?",
+      "a": "Yes. Your first consultation with our team is free."
+    },
+    {
+      "q": "What services does Al Aidy Group offer?",
+      "a": "Banking & financial solutions, and business & digital solutions — see our services above."
+    },
+    {
+      "q": "Can you help with company formation?",
+      "a": ""
+    },
+    {
+      "q": "Can you help me open a business bank account?",
+      "a": ""
+    },
+    {
+      "q": "My application was rejected before — can you still help?",
+      "a": ""
+    },
+    {
+      "q": "What business finance options can you support?",
+      "a": ""
+    }
+  ],
+  "reviewers": [
+    "Mohamed Mady",
+    "Hazem Abdel Aleem",
+    "Ivana Jocic"
+  ],
+  "freeConsultation": {
+    "h1": "Book your <em>free consultation.</em>",
+    "p": "Tell us a little about what you need. A member of our team will contact you to discuss your options.",
+    "s": [
+      "Share your details and the service you need",
+      "Our team reviews your request",
+      "We call you to discuss the next steps"
+    ],
+    "form": "Request a call back",
+    "f": [
+      "Full name",
+      "Phone number",
+      "Email address",
+      "Select a service ▾",
+      "How can we help?"
+    ],
+    "sub": "Book My Free Consultation",
+    "agree": "By submitting, you agree to be contacted by Al Aidy Group about your enquiry.",
+    "next_e": "What Happens Next",
+    "next_h": "From your first call to the bank's decision",
+    "msg": "Send us a message",
+    "send": "Send Message",
+    "map": "Google Maps — Westburry Tower-1, Dubai",
+    "yourmsg": "Your message"
+  },
+  "uae55": {
+    "h1": "55 Years of Unity.<br>Generations of <em>Ambition.</em>",
+    "p": "Celebrating a nation that inspires dreams, empowers ambitions, and builds a future for every generation.",
+    "why_e": "Your Next Step",
+    "why_h": "One partner for every generation's ambitions.",
+    "why_p": "Whether it's a first home, a growing business or your next financial step, our team helps you compare options across 18+ UAE banks.",
+    "bk_e": "Free Consultation",
+    "bk_h": "Let's talk about your next step.",
+    "bk_p": "Share your details and our team will call you to discuss your options."
+  },
+  "contact": {
+    "phone": "+971 4 232 2774",
+    "whatsapp": "https://wa.me/97142322774",
+    "email": "info@alaidygroup.com",
+    "address": "Office 303-275, Westburry Tower-1, Dubai, UAE"
+  }
+}

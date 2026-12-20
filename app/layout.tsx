@@ -1,10 +1,8 @@
 import type { ReactNode } from "react"
-import "./globals.css"
+import "./site.css"
 import { getLocale } from "./_lib/locale"
-import ScrollEffects from "./_components/ScrollEffects"
-import MobileActions from "./_components/MobileActions"
 
-const brandImage = "https://framerusercontent.com/images/f2noCmvFpCpDTUk11PGBQjkxAY.png?scale-down-to=512&width=3448&height=3076"
+const brandImage = "/images/brand/logo-blue.png"
 
 export async function generateMetadata() {
   const locale = await getLocale()
@@ -18,8 +16,10 @@ export async function generateMetadata() {
   return {
     title,
     description,
-    openGraph: { title, description, images: [brandImage], type: "website" },
+    openGraph: { title, description, url: "https://www.alaidygroup.com", images: [brandImage], type: "website" },
     icons: { icon: brandImage },
+    metadataBase: new URL("https://www.alaidygroup.com"),
+    alternates: { languages: { en: "/en", ar: "/ar" } },
   }
 }
 
@@ -27,7 +27,18 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const locale = await getLocale()
   return (
     <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
-      <body>{children}<ScrollEffects /><MobileActions locale={locale} /></body>
+      <body>
+        {children}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "Al Aidy Group",
+          url: "https://www.alaidygroup.com",
+          email: "info@alaidygroup.com",
+          telephone: "+97142322774",
+          address: { "@type": "PostalAddress", streetAddress: "Office 303-275, Westburry Tower-1", addressLocality: "Dubai", addressCountry: "AE" },
+        }).replace(/</g, "\\u003c") }} />
+      </body>
     </html>
   )
 }
