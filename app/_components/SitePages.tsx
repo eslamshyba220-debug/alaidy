@@ -5,6 +5,7 @@ import { getSiteContent, richText, type SiteContent } from "../_lib/site-content
 import HeroSlider from "./HeroSlider"
 import LeadForm from "./LeadForm"
 import LanguageSwitch from "./LanguageSwitch"
+import SiteAnimations from "./SiteAnimations"
 
 type Props = { locale: Locale }
 const asset = (path: string) => path.startsWith("/") ? path : `/images/${path}`
@@ -60,7 +61,7 @@ function Footer({ locale, content }: { locale: Locale; content: SiteContent }) {
 
 function Shell({ locale, children }: Props & { children: React.ReactNode }) {
   const content = getSiteContent(locale)
-  return <><Header locale={locale} content={content} />{children}<Footer locale={locale} content={content} /><a className="whatsapp-float" href="https://wa.me/97142322774" aria-label="WhatsApp" target="_blank" rel="noreferrer">◉</a></>
+  return <><Header locale={locale} content={content} />{children}<Footer locale={locale} content={content} /><a className="whatsapp-float" href="https://wa.me/97142322774" aria-label="WhatsApp" target="_blank" rel="noreferrer">◉</a><SiteAnimations /></>
 }
 
 function Eyebrow({ children }: { children: string }) { return <p className="eyebrow">{children}</p> }
