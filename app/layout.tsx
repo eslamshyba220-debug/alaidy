@@ -20,6 +20,7 @@ export async function generateMetadata() {
     icons: { icon: brandImage },
     metadataBase: new URL("https://www.alaidygroup.com"),
     alternates: { languages: { en: "/en", ar: "/ar" } },
+    other: { "business-profile-verification": "4d3TCVurMe6cIPNSGPzbXLfNCQCtsC2jic9eorL0Bxg" },
   }
 }
 
