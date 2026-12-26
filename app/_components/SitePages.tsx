@@ -6,6 +6,7 @@ import HeroSlider from "./HeroSlider"
 import LeadForm from "./LeadForm"
 import LanguageSwitch from "./LanguageSwitch"
 import SiteAnimations from "./SiteAnimations"
+import { getLegalDocument } from "../_lib/legal"
 
 type Props = { locale: Locale }
 const asset = (path: string) => path.startsWith("/") ? path : `/images/${path}`
@@ -55,7 +56,7 @@ function Footer({ locale, content }: { locale: Locale; content: SiteContent }) {
       ].map(group => <div key={group.title}><h3>{group.title}</h3>{group.services.map(item => <Link href={`/services/${item.slug}`} key={item.slug}>{item.name}</Link>)}</div>)}
       <div><h3>{ui.contact}</h3><a href="tel:+971542328018" dir="ltr">0542328018</a><a href="mailto:info@alaidygroup.com" dir="ltr">info@alaidygroup.com</a><a href="https://wa.me/97142322774" target="_blank" rel="noreferrer">WhatsApp: +971 4 232 2774</a></div>
     </div>
-    <div className="footer-legal"><p>{ui.lic}</p><p>{ui.disc}</p><small>{ui.copy}</small></div>
+    <div className="footer-legal"><p>{ui.lic}</p><p>{ui.disc}</p><small>{ui.copy.split(" · ")[0]} · <Link href="/privacy-policy">{getLegalDocument("privacy", locale).title}</Link> · <Link href="/terms-of-use">{getLegalDocument("terms", locale).title}</Link></small></div>
   </div></footer>
 }
 
@@ -230,5 +231,18 @@ export function CampaignPage({ locale }: Props) {
     <section className="section section-soft"><div className="container"><Eyebrow>{c.why_e}</Eyebrow><h2>{c.why_h}</h2><p>{c.why_p}</p><div className="service-grid campaign-service-grid">{campaignServices.map(service => <Link className="service-card" href={`/services/${service.slug}`} key={service.slug}><div className="service-card-copy"><h4>{service.name}</h4><p>{service.cardText}</p><span>{content.ui.more} {content.ui.arrow}</span></div><Image src={service.cardImage} alt="" width={420} height={300} /></Link>)}</div></div></section>
     <section className="section"><div className="container form-layout"><div><Eyebrow>{c.bk_e}</Eyebrow><h2>{c.bk_h}</h2><p>{c.bk_p}</p></div><LeadForm content={content} locale={locale} /></div></section>
     <p className="container disclaimer">{content.ui.disc}</p>
+  </main></Shell>
+}
+
+export function LegalPage({ locale, kind }: Props & { kind: "privacy" | "terms" }) {
+  const doc = getLegalDocument(kind, locale)
+  return <Shell locale={locale}><main>
+    <section className="page-hero"><div className="container"><Eyebrow>{doc.updated}</Eyebrow><h1>{doc.title}</h1><p>{doc.intro}</p></div></section>
+    <section className="section"><div className="container"><div className="legal-body">{doc.sections.map(section => <section key={section.title}>
+      <h2>{section.title}</h2>
+      {section.paragraphs?.map(text => <p key={text}>{text}</p>)}
+      {section.list && <ul>{section.list.map(item => <li key={item}>{item}</li>)}</ul>}
+      {section.after?.map(text => <p key={text}>{text}</p>)}
+    </section>)}</div></div></section>
   </main></Shell>
 }
