@@ -82,9 +82,9 @@ export default function Footer4({ slots = [] , locale = "en" }: { slots?: string
                     <ContactIcon kind="whatsapp" />
                     <span><bdi>{locale === "ar" ? "واتساب: " : "WhatsApp: "}</bdi><bdi dir="ltr">{formatWhatsAppNumber()}</bdi></span>
                   </a>
-                  <a className={styles["footer-contact-row"]} href="mailto:contact@alaidygroup.com">
+                  <a className={styles["footer-contact-row"]} href="mailto:info@alaidygroup.com">
                     <ContactIcon kind="email" />
-                    <span dir="ltr">contact@alaidygroup.com</span>
+                    <span dir="ltr">info@alaidygroup.com</span>
                   </a>
                   <a className={styles["footer-contact-row"]} href="https://www.alaidygroup.com" target="_blank" rel="noopener noreferrer">
                     <ContactIcon kind="website" />
