@@ -82,7 +82,7 @@ function Banks({ locale, content }: { locale: Locale; content: SiteContent }) {
 }
 
 function Journey({ locale, content }: { locale: Locale; content: SiteContent }) {
-  return <section className="journey" style={{ backgroundImage: `linear-gradient(90deg,rgba(14,42,92,.94),rgba(14,42,92,.12)),url("/images/sections/banner-journey${locale === "ar" ? "-rtl" : ""}.png")` }}>
+  return <section className="journey" style={{ backgroundImage: `linear-gradient(90deg,rgba(14,42,92,.94),rgba(14,42,92,.12)),url("/images/sections/banner-journey${locale === "ar" ? "-rtl" : ""}.webp")` }}>
     <div className="container journey-copy"><Eyebrow>{content.ui.jr_e}</Eyebrow><h2>{content.ui.jr_h}</h2><p>{content.ui.jr_p}</p><Link className="button button-orange" href="/free-consultation">{content.ui.start}</Link></div>
   </section>
 }
@@ -155,7 +155,7 @@ function FAQ({ locale, content }: { locale: Locale; content: SiteContent }) {
 }
 
 function ClosingCTA({ locale, content }: { locale: Locale; content: SiteContent }) {
-  return <section className="closing-cta" style={{ backgroundImage: `linear-gradient(90deg,rgba(14,42,92,.82),rgba(14,42,92,.25)),url("/images/sections/cta-steps${locale === "ar" ? "-rtl" : ""}.png")` }}>
+  return <section className="closing-cta" style={{ backgroundImage: `linear-gradient(90deg,rgba(14,42,92,.82),rgba(14,42,92,.25)),url("/images/sections/cta-steps${locale === "ar" ? "-rtl" : ""}.webp")` }}>
     <div className="container"><Eyebrow>{content.ui.fn_e}</Eyebrow><h2>{content.ui.fn_h}</h2><p>{content.ui.fn_p}</p><div className="button-row"><Link className="button button-orange" href="/free-consultation">{content.ui.book}</Link><a className="button button-glass" href="https://wa.me/97142322774">{content.ui.wa}</a></div></div>
   </section>
 }
@@ -205,7 +205,7 @@ export function AboutPage({ locale }: Props) {
 export function ConsultationPage({ locale, contact = false }: Props & { contact?: boolean }) {
   const content = getSiteContent(locale)
   return <Shell locale={locale}><main>
-    <section className="page-hero consultation-page-hero" style={{ backgroundImage: `linear-gradient(90deg,rgba(14,42,92,.9),rgba(14,42,92,.15)),url("/images/sections/cta-steps${locale === "ar" ? "-rtl" : ""}.png")` }}><div className="container"><Eyebrow>{contact ? content.ui.ct_e : content.freeConsultation.next_e}</Eyebrow><h1>{contact ? content.ui.ct_h : richText(content.freeConsultation.h1)}</h1><p>{contact ? content.ui.ct_p : content.freeConsultation.p}</p></div></section>
+    <section className="page-hero consultation-page-hero" style={{ backgroundImage: `linear-gradient(90deg,rgba(14,42,92,.9),rgba(14,42,92,.15)),url("/images/sections/cta-steps${locale === "ar" ? "-rtl" : ""}.webp")` }}><div className="container"><Eyebrow>{contact ? content.ui.ct_e : content.freeConsultation.next_e}</Eyebrow><h1>{contact ? content.ui.ct_h : richText(content.freeConsultation.h1)}</h1><p>{contact ? content.ui.ct_p : content.freeConsultation.p}</p></div></section>
     {contact && <ContactBlock content={content} />}
     {!contact && <section className="section"><div className="container form-layout"><div><Eyebrow>{content.freeConsultation.next_e}</Eyebrow><h2>{content.freeConsultation.next_h}</h2><ol className="numbered-steps">{content.freeConsultation.s.map((step, index) => <li key={step}><span>0{index + 1}</span>{step}</li>)}</ol><p className="disclaimer">{content.ui.disc}</p></div><LeadForm content={content} locale={locale} /></div></section>}
     {contact && <section className="section section-soft"><div className="container contact-form-layout"><div><Eyebrow>{content.freeConsultation.msg}</Eyebrow><h2>{content.freeConsultation.send}</h2></div><LeadForm content={content} locale={locale} /></div></section>}

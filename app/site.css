@@ -77,3 +77,11 @@ html.anim-ready .anim.is-visible{opacity:1;translate:none}
 .whatsapp-float{background:#25d366;color:#fff}.whatsapp-float:hover{background:#1ebe5b}
 @media(max-width:760px){.review-card{flex-basis:82%;min-width:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+/* UAE 55 hero: shade behind the headline, and service names in the card panels */
+.campaign-art::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:84%;border-radius:22px 22px 0 0;pointer-events:none;background:linear-gradient(90deg,rgba(14,42,92,.9) 0%,rgba(14,42,92,.66) 34%,rgba(14,42,92,0) 62%);-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
+html[dir=rtl] .campaign-art::before{background:linear-gradient(270deg,rgba(14,42,92,.9) 0%,rgba(14,42,92,.66) 34%,rgba(14,42,92,0) 62%)}
+.campaign-copy h1,.campaign-copy p{text-shadow:0 2px 14px rgba(6,20,48,.5)}
+.campaign-hotspots{z-index:2}
+.campaign-hotspots a{top:86.6%;height:8.5%;display:flex;align-items:center;justify-content:center;padding:0 8px;text-indent:0;text-align:center;line-height:1.2;color:var(--navy);font-weight:800;font-size:clamp(10px,1.15vw,16px);transition:color .2s}
+.campaign-hotspots a:hover,.campaign-hotspots a:focus-visible{color:var(--orange)}
+@media(max-width:760px){.campaign-art::before{display:none}.campaign-copy h1,.campaign-copy p{text-shadow:none}}
